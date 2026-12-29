@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>A-DAY: Resistance</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="vignette"></div>
+<div id="hud">
+  <header><div class="brand"><b>A-DAY</b><span>RESISTANCE</span></div><div class="district"><i></i> JERSEY CITY <small>EMERGENCY CURfew 02:00</small></div></header>
+  <aside class="quest"><small>ACTIVE OBJECTIVE</small><h2 id="objective">ESCAPE THE ADVISORY PATROL</h2><p id="questSub">Reach the Resistance safehouse</p><div class="progress"><i id="progress"></i></div></aside>
+  <div class="hero-card"><div id="heroPortrait" class="portrait">MK</div><div><small>PLAYABLE HERO</small><strong id="heroName">MS. MARVEL</strong><div class="bars"><i id="health"></i></div></div></div>
+  <div class="abilities"><button data-action="dash"><kbd>SHIFT</kbd><span>DASH</span></button><button data-action="power"><kbd>E</kbd><span>EMBIGGEN</span></button><button data-action="attack"><kbd>LMB</kbd><span>STRIKE</span></button></div>
+  <div class="minimap"><canvas id="map" width="190" height="190"></canvas><div class="compass">N</div></div>
+  <div id="prompt"></div>
+</div>
+<div id="intro">
+  <div class="classification">S.H.I.E.L.D. ARCHIVE // 04.12.2026</div>
+  <h1>A-DAY</h1><p>THE WORLD CHANGED. SO DID WE.</p>
+  <button id="start">ENTER JERSEY CITY</button>
+</div>
+<div id="roster"><button class="close">×</button><h3>RESISTANCE ROSTER</h3><div id="heroes"></div></div>
+<div id="touch"><div id="stick"><i></i></div><div class="touch-actions"><button data-action="attack">⚡</button><button data-action="power">◆</button><button data-action="dash">»</button></div></div>
+<script src="game.js"></script>
+</body></html>
